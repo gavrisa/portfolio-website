@@ -1,0 +1,36 @@
+{
+  "name": "jekaterina-portfolio",
+  "version": "1.0.0",
+  "description": "Jekaterina Gavrisa's Portfolio Website - A minimalist design showcasing UX/UI work",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 start-server.py",
+    "dev": "python3 start-server.py",
+    "serve": "python3 -m http.server 8000",
+    "serve-alt": "php -S localhost:8000",
+    "live-server": "npx live-server --port=8000 --no-browser=false",
+    "preview": "python3 start-server.py"
+  },
+  "keywords": [
+    "portfolio",
+    "ux",
+    "ui",
+    "design",
+    "web",
+    "responsive",
+    "minimalist"
+  ],
+  "author": "Jekaterina Gavrisa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio"
+  },
+  "homepage": "https://yourusername.github.io/portfolio",
+  "devDependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
